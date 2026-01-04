@@ -1,0 +1,17 @@
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Florb\obj\Debug\net8.0\Florb.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Florb\obj\Debug\net8.0\Florb.AssemblyInfoInputs.cache
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Florb\obj\Debug\net8.0\Florb.AssemblyInfo.cs
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Florb\obj\Debug\net8.0\Florb.csproj.CoreCompileInputs.cache
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Florb\bin\Debug\net8.0\Florb.exe
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Florb\bin\Debug\net8.0\Florb.deps.json
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Florb\bin\Debug\net8.0\Florb.runtimeconfig.json
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Florb\bin\Debug\net8.0\Florb.dll
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Florb\bin\Debug\net8.0\Florb.pdb
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Florb\obj\Debug\net8.0\Florb.dll
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Florb\obj\Debug\net8.0\refint\Florb.dll
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Florb\obj\Debug\net8.0\Florb.pdb
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Florb\obj\Debug\net8.0\Florb.genruntimeconfig.cache
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Florb\obj\Debug\net8.0\ref\Florb.dll
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Florb\bin\Debug\net8.0\Lokad.ILPack.dll
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Florb\obj\Debug\net8.0\Florb.csproj.AssemblyReference.cache
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Florb\obj\Debug\net8.0\Florb.csproj.Up2Date

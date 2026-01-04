@@ -1,0 +1,14 @@
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Interface Test\bin\Debug\net8.0\Interface Test.exe
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Interface Test\bin\Debug\net8.0\Interface Test.deps.json
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Interface Test\bin\Debug\net8.0\Interface Test.runtimeconfig.json
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Interface Test\bin\Debug\net8.0\Interface Test.dll
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Interface Test\bin\Debug\net8.0\Interface Test.pdb
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Interface Test\obj\Debug\net8.0\Interface Test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Interface Test\obj\Debug\net8.0\Interface Test.AssemblyInfoInputs.cache
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Interface Test\obj\Debug\net8.0\Interface Test.AssemblyInfo.cs
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Interface Test\obj\Debug\net8.0\Interface Test.csproj.CoreCompileInputs.cache
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Interface Test\obj\Debug\net8.0\Interface Test.dll
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Interface Test\obj\Debug\net8.0\refint\Interface Test.dll
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Interface Test\obj\Debug\net8.0\Interface Test.pdb
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Interface Test\obj\Debug\net8.0\Interface Test.genruntimeconfig.cache
+C:\Users\nobem\Documents\Github\Florb-Programming-language\Interface Test\obj\Debug\net8.0\ref\Interface Test.dll

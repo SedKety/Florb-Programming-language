@@ -1,0 +1,151 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nobem\\Documents\\Github\\Florb-Programming-language\\Florb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DE649238-E617-4DB3-A8A6-7CF434C591D9}|Florb.csproj|c:\\users\\nobem\\documents\\github\\florb-programming-language\\florb\\src\\compiler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE649238-E617-4DB3-A8A6-7CF434C591D9}|Florb.csproj|solutionrelative:src\\compiler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE649238-E617-4DB3-A8A6-7CF434C591D9}|Florb.csproj|c:\\users\\nobem\\documents\\github\\florb-programming-language\\florb\\src\\test.florb||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{DE649238-E617-4DB3-A8A6-7CF434C591D9}|Florb.csproj|solutionrelative:src\\test.florb||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE649238-E617-4DB3-A8A6-7CF434C591D9}|Florb.csproj|c:\\users\\nobem\\documents\\github\\florb-programming-language\\florb\\src\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE649238-E617-4DB3-A8A6-7CF434C591D9}|Florb.csproj|solutionrelative:src\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE649238-E617-4DB3-A8A6-7CF434C591D9}|Florb.csproj|c:\\users\\nobem\\documents\\github\\florb-programming-language\\florb\\src\\words\\methods\\print.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE649238-E617-4DB3-A8A6-7CF434C591D9}|Florb.csproj|solutionrelative:src\\words\\methods\\print.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE649238-E617-4DB3-A8A6-7CF434C591D9}|Florb.csproj|c:\\users\\nobem\\documents\\github\\florb-programming-language\\florb\\src\\ruleengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE649238-E617-4DB3-A8A6-7CF434C591D9}|Florb.csproj|solutionrelative:src\\ruleengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE649238-E617-4DB3-A8A6-7CF434C591D9}|Florb.csproj|c:\\users\\nobem\\documents\\github\\florb-programming-language\\florb\\src\\words\\word.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE649238-E617-4DB3-A8A6-7CF434C591D9}|Florb.csproj|solutionrelative:src\\words\\word.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE649238-E617-4DB3-A8A6-7CF434C591D9}|Florb.csproj|c:\\users\\nobem\\documents\\github\\florb-programming-language\\florb\\src\\words\\methods\\method.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE649238-E617-4DB3-A8A6-7CF434C591D9}|Florb.csproj|solutionrelative:src\\words\\methods\\method.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE649238-E617-4DB3-A8A6-7CF434C591D9}|Florb.csproj|c:\\users\\nobem\\documents\\github\\florb-programming-language\\florb\\src\\words\\operators\\plus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE649238-E617-4DB3-A8A6-7CF434C591D9}|Florb.csproj|solutionrelative:src\\words\\operators\\plus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Test.florb",
+              "DocumentMoniker": "C:\\Users\\nobem\\Documents\\Github\\Florb-Programming-language\\Florb\\Src\\Test.florb",
+              "RelativeDocumentMoniker": "Src\\Test.florb",
+              "ToolTip": "C:\\Users\\nobem\\Documents\\Github\\Florb-Programming-language\\Florb\\Src\\Test.florb",
+              "RelativeToolTip": "Src\\Test.florb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-21T12:52:05.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nobem\\Documents\\Github\\Florb-Programming-language\\Florb\\Src\\Program.cs",
+              "RelativeDocumentMoniker": "Src\\Program.cs",
+              "ToolTip": "C:\\Users\\nobem\\Documents\\Github\\Florb-Programming-language\\Florb\\Src\\Program.cs",
+              "RelativeToolTip": "Src\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T10:43:12.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Compiler.cs",
+              "DocumentMoniker": "C:\\Users\\nobem\\Documents\\Github\\Florb-Programming-language\\Florb\\Src\\Compiler.cs",
+              "RelativeDocumentMoniker": "Src\\Compiler.cs",
+              "ToolTip": "C:\\Users\\nobem\\Documents\\Github\\Florb-Programming-language\\Florb\\Src\\Compiler.cs",
+              "RelativeToolTip": "Src\\Compiler.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAgwG4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T12:40:01.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RuleEngine.cs",
+              "DocumentMoniker": "C:\\Users\\nobem\\Documents\\Github\\Florb-Programming-language\\Florb\\Src\\RuleEngine.cs",
+              "RelativeDocumentMoniker": "Src\\RuleEngine.cs",
+              "ToolTip": "C:\\Users\\nobem\\Documents\\Github\\Florb-Programming-language\\Florb\\Src\\RuleEngine.cs",
+              "RelativeToolTip": "Src\\RuleEngine.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T12:18:01.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Word.cs",
+              "DocumentMoniker": "C:\\Users\\nobem\\Documents\\Github\\Florb-Programming-language\\Florb\\Src\\Words\\Word.cs",
+              "RelativeDocumentMoniker": "Src\\Words\\Word.cs",
+              "ToolTip": "C:\\Users\\nobem\\Documents\\Github\\Florb-Programming-language\\Florb\\Src\\Words\\Word.cs",
+              "RelativeToolTip": "Src\\Words\\Word.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T12:25:00.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Method.cs",
+              "DocumentMoniker": "C:\\Users\\nobem\\Documents\\Github\\Florb-Programming-language\\Florb\\Src\\Words\\Methods\\Method.cs",
+              "RelativeDocumentMoniker": "Src\\Words\\Methods\\Method.cs",
+              "ToolTip": "C:\\Users\\nobem\\Documents\\Github\\Florb-Programming-language\\Florb\\Src\\Words\\Methods\\Method.cs",
+              "RelativeToolTip": "Src\\Words\\Methods\\Method.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T13:25:50.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Print.cs",
+              "DocumentMoniker": "C:\\Users\\nobem\\Documents\\Github\\Florb-Programming-language\\Florb\\Src\\Words\\Methods\\Print.cs",
+              "RelativeDocumentMoniker": "Src\\Words\\Methods\\Print.cs",
+              "ToolTip": "C:\\Users\\nobem\\Documents\\Github\\Florb-Programming-language\\Florb\\Src\\Words\\Methods\\Print.cs",
+              "RelativeToolTip": "Src\\Words\\Methods\\Print.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T13:31:38.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Plus.cs",
+              "DocumentMoniker": "C:\\Users\\nobem\\Documents\\Github\\Florb-Programming-language\\Florb\\Src\\Words\\Operators\\Plus.cs",
+              "RelativeDocumentMoniker": "Src\\Words\\Operators\\Plus.cs",
+              "ToolTip": "C:\\Users\\nobem\\Documents\\Github\\Florb-Programming-language\\Florb\\Src\\Words\\Operators\\Plus.cs",
+              "RelativeToolTip": "Src\\Words\\Operators\\Plus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T13:35:13.09Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

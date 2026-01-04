@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "cGBJX87gm8Q=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\nobem\\Documents\\Github\\Florb-Programming-language\\Florb\\Florb.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\nobem\\.nuget\\packages\\lokad.ilpack\\0.3.0\\lokad.ilpack.0.3.0.nupkg.sha512",
+    "C:\\Users\\nobem\\.nuget\\packages\\system.collections.immutable\\6.0.0\\system.collections.immutable.6.0.0.nupkg.sha512",
+    "C:\\Users\\nobem\\.nuget\\packages\\system.reflection.emit\\4.7.0\\system.reflection.emit.4.7.0.nupkg.sha512",
+    "C:\\Users\\nobem\\.nuget\\packages\\system.reflection.emit.lightweight\\4.7.0\\system.reflection.emit.lightweight.4.7.0.nupkg.sha512",
+    "C:\\Users\\nobem\\.nuget\\packages\\system.reflection.metadata\\6.0.1\\system.reflection.metadata.6.0.1.nupkg.sha512",
+    "C:\\Users\\nobem\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.0.0\\system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
